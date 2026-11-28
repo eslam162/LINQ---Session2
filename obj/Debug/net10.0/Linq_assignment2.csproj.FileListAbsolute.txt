@@ -1,0 +1,15 @@
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\bin\Debug\net10.0\Linq_assignment2.exe
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\bin\Debug\net10.0\Linq_assignment2.deps.json
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\bin\Debug\net10.0\Linq_assignment2.runtimeconfig.json
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\bin\Debug\net10.0\Linq_assignment2.dll
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\bin\Debug\net10.0\Linq_assignment2.pdb
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.GeneratedMSBuildEditorConfig.editorconfig
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.AssemblyInfoInputs.cache
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.AssemblyInfo.cs
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.csproj.CoreCompileInputs.cache
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.dll
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\refint\Linq_assignment2.dll
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.pdb
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_assignment2.genruntimeconfig.cache
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\ref\Linq_assignment2.dll
+D:\my_projects\test_zone\Linq_assignment2\Linq_assignment2\obj\Debug\net10.0\Linq_ass.3978C4F7.Up2Date
